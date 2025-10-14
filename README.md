@@ -1,1 +1,1 @@
-# sns-aws-prototypeA1
+# sns-aws-prototype
